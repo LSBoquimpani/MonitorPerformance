@@ -1,0 +1,17 @@
+# Backups gerados durante desenvolvimento
+*.bak
+*.bak2
+*.bak3
+*.bak4
+
+# Arquivo nul (artefato do Windows)
+nul
+
+# NinjaTrader compilados
+*.dll
+*.pdb
+
+# Visual Studio
+.vs/
+bin/
+obj/
